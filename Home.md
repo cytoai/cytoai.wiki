@@ -4,7 +4,7 @@ Welcome to the Cyto.ai hackathon wiki!
 
 | Name        | tl;dr           | longer version  |
 | ------------- |:-------------:| -----:|
-| ChristianMarzahl      | BBBC021 Transfer Learning |  |
+| ChristianMarzahl      | TensorFlowJS Mask-R-CNN |  |
 | StefanGerlach      |  BBBC021 Transfer Learning  |  |
 | jenskrauth |       BBBC021 Transfer Learning   | |
 | mariamnassar	      | Downloading Data / Reading tfjs |  |
