@@ -21,6 +21,19 @@ Welcome to the Cyto.ai hackathon wiki!
 
 * [Current Schedule](https://github.com/DS3Lab/cytoai/wiki/Schedule)
 
+## Data
+
+### [Data Science Bowl 2018](http://keras-rcnn.storage.googleapis.com/DSB2018.tar.gz)
+https://www.kaggle.com/cloudfall/pytorch-tutorials-on-dsb2018?scriptVersionId=2305973
+
+### [Malaria Phenotype](http://keras-rcnn.storage.googleapis.com/malaria_phenotype.tar.gz)
+    """
+    Load Hung, et al.’s malaria dataset.
+    Hung, et al.’s malaria dataset is a collection of blood smears from
+    multiple patients captured by a variety of microscopes. Images are
+    accompanied by bounding boxes that capture each cell’s location and
+    corresponding class labels that describe each cell’s phenotype.
+    """
 
 ## Teams
 We will have two teams:
