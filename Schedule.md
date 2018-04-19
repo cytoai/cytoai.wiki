@@ -19,7 +19,7 @@ Location: [R40, Sorell Hotel Rütli, Zähringerstrasse, Zurich, Switzerland](htt
 | 12:25am - 1:30pm | **Goals of this Hackathon + Discussion**, Chris Friedrich, Ce Zhang |    |
 | 1:30pm - 2:30pm | Lunch      |    |
 | 2:30pm - 6pm | Split up in Teams and Hack |    |
-| 6pm | Dinner together :) |    |
+| 6pm | Open Evening |    |
 
 
 ### 20th April - Hack Day 1
