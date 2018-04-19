@@ -28,6 +28,7 @@ More infos [here](https://js.tensorflow.org/tutorials/tfjs-layers-for-keras-user
 ### Pretrained Model (from python in js)
 - Implement and train nn on BBBC021 and port it to tensorflow.js [[Link to cropped cells](https://drive.google.com/file/d/0BzqMoW6EWwvoQVgyQnlYMVRFYjA/view?usp=sharing)][
 [Link to Metadata](https://data.broadinstitute.org/bbbc/BBBC021/)]
+[Link to the compressed Metadata](https://drive.google.com/file/d/1jvlCHWIcvwMd4LONWe_qVp6tPJJcvJd_/view?usp=sharing)]
 - Implement and train FCNN or Mask R-CNN on Malaria Dataset [[Link to Malaria Dataset](https://github.com/broadinstitute/keras-rcnn)]
 
 @daviddao
