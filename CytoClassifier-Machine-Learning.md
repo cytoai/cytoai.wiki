@@ -36,3 +36,4 @@ More infos [here](https://js.tensorflow.org/tutorials/tfjs-layers-for-keras-user
 ### Cool examples
 
 Yolo9000 in the browser [Link](https://modeldepot.github.io/tfjs-yolo-tiny-demo/)
+Mobile Net Layer Visualisation [Link](https://beta.observablehq.com/@nsthorat/visualizing-activations-of-mobilenet-with-tensorflow-js)
