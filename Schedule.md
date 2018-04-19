@@ -14,7 +14,7 @@ Location: [R40, Sorell Hotel Rütli, Zähringerstrasse, Zurich, Switzerland](htt
 
 | Time        | Curriculum           | Notes  |
 | ------------- |:-------------:| -----:|
-| 11 - 12am      | [The Challenges and Promises of Large-Scale Biological Imaging](https://www.systems.ethz.ch/research/COMPASS), Jane Hung | Location: ETH CAB F72  |
+| 11 - 12am      | [The Challenges and Promises of Large-Scale Biological Imaging](https://www.systems.ethz.ch/research/COMPASS), Jane Hung | Location: ETH CAB E72  |
 | 12:15am -  12:25am     |  **Intro: Welcome to Cyto.ai**, David Dao    |  At Hotel |
 | 12:25am - 1:30pm | **Goals of this Hackathon + Discussion**, Chris Friedrich, Ce Zhang |    |
 | 1:30pm - 2:30pm | Lunch      |    |
