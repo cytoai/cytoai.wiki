@@ -7,7 +7,7 @@ Welcome to the Cyto.ai hackathon wiki!
 | ChristianMarzahl      | TensorFlowJS Mask-R-CNN |  |
 | StefanGerlach      |  BBBC021 Transfer Learning  |  |
 | jenskrauth |       BBBC021 Transfer Learning   | |
-| mariamnassar	      | Downloading Data / Reading tfjs |  |
+| mariamnassar	      | Downloading Data / Reading tfjs/JSON Server |  |
 | bojan-karlas      |  Hyperparameter / Utilities in tfjs    |  |
 | j-rausch |       Transfer Learning   | |
 | AlexChrisF     | UI/UX CytoClassifier Lead |  |
